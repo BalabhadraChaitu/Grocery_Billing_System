@@ -1,72 +1,53 @@
-🛒 Grocery Billing System
+# 🛒 Grocery Billing System
 
-A menu-driven Grocery Billing System developed in Python using Object-Oriented Programming (OOP) principles. This console-based application streamlines store inventory management, product pricing, automated discount calculations, and customer receipt generation.
+A menu-driven **Grocery Billing System** developed in Python using Object-Oriented Programming (OOP) principles. This console-based application simplifies grocery store operations by managing products, updating prices, calculating discounts, generating customer bills, and maintaining transaction history.
 
-✨ Key Features
+## ✨ Key Features
 
-Product Catalog Management:
+### 1. Product Catalog Management
+- Display all available products with Product ID, Name, Price, and Discount.
+- Add new products with unique Product IDs.
+- Update existing product prices and discount rates.
+- Validate product prices and discount percentages.
 
-View all available products with their ID, Name, Unit Price (in Rs.), and Base Discount percentage.
+### 2. Automated Customer Billing
+- Generate bills by entering customer details.
+- Add multiple products to the cart using Product IDs and quantities.
+- Automatically calculate product prices and discounts.
+- Apply an additional **5% bulk discount** when purchasing 10 or more units of an item.
+- Generate itemized receipts with subtotal, total discount, and final payable amount.
 
-Add new products to the store inventory with built-in price and discount validation.
+### 3. Transaction History
+- Generate sequential Bill IDs starting from **1001**.
+- Store completed bills during the application session.
+- View previous transactions with Bill ID, customer name, and final bill amount.
 
-Update existing product prices and discount rates dynamically.
+## 🏗️ Project Architecture (OOP Design)
 
-Automated Customer Billing:
+The application is structured into three main classes:
 
-Add multiple items to a customer cart using product IDs and quantities.
+1. **Product:** Represents individual grocery products and stores product details such as ID, name, price, and discount.
+2. **GroceryStore:** Manages product inventory, cart processing, discount calculations, bill generation, and transaction history.
+3. **GroceryBilling:** Acts as the main controller and manages the interactive menu system.
 
-Smart Bulk Discounting: Automatically applies an extra 5% discount on any item purchased in quantities of 10 or more, stacked on top of the product's base discount.
+## 📋 Menu Options & Functionality
 
-Generates a clean, itemized receipt displaying subtotal, total discount saved, and final payable amount.
+### 1. Main Menu
+- **1. Billing:** Opens the customer billing and transaction history section.
+- **2. Add/Update Products and Pricing:** Opens product management options.
+- **3. Exit:** Closes the application.
 
-Transaction History:
+### 2. Billing Section
+- **1. Generate New Bill:** Enter customer details, select products, enter quantities, and generate an itemized bill.
+- **2. View Bill History:** Displays previously generated bills.
+- **3. Back to Main Menu:** Returns to the main menu.
 
-Assigns sequential Bill IDs starting from 1001.
-
-Logs every completed bill so store staff can review past transactions during the session.
-
-🏗️ Project Architecture (OOP Design)
-
-The application is cleanly structured into three core classes:
-
-Product: Represents an individual grocery item (pid, name, price, discount) and handles formatting its display row.
-
-GroceryStore: Manages the product dictionary, cart processing, discount logic, bill generation, and bill history tracking.
-
-GroceryBilling: Acts as the main controller providing the top-level interactive menu loop.
-
-📋 Menu Options & Functionality
-
-The application is organized into an intuitive, multi-level menu system:
-
-1. Main Menu
-
-1. Billing: Opens the customer billing and transaction history section.
-
-2. Add/Update Products and Pricing: Opens the store inventory and product management section.
-
-3. Exit: Closes the application with a thank-you message.
-
-2. Billing Section (Option 1)
-
-1. Generate New Bill: Prompts for the customer's name, displays available products, allows adding multiple items by Product ID and quantity (enter 0 to finish), applies base and bulk (10+ quantity) discounts, prints the itemized bill, and records it in history.
-
-2. View Bill History: Displays all bills generated during the session with their unique Bill ID (1001 onwards), customer name, and final amount.
-
-3. Back to Main Menu: Returns to the main menu.
-
-3. Product Management (Option 2)
-
-1. Display Products: Lists all currently available products along with their ID, Name, Unit Price, and Discount percentage.
-
-2. Add New Product: Lets the user add a new item by entering a unique Product ID, Name, Price (> 0), and Discount (0–100%).
-
-3. Update Product Price: Allows modifying the unit price of an existing product using its Product ID.
-
-4. Update Product Discount: Allows updating the discount percentage (0–100%) of an existing product using its Product ID.
-
-5. Back to Main Menu: Returns to the main menu.
+### 3. Product Management Section
+- **1. Display Products:** Lists all available products.
+- **2. Add New Product:** Adds a new product with its ID, name, price, and discount.
+- **3. Update Product Price:** Modifies the price of an existing product.
+- **4. Update Product Discount:** Changes the discount percentage of an existing product.
+- **5. Back to Main Menu:** Returns to the main menu.
 
 ## 🛠️ Technologies Used
 
